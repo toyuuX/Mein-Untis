@@ -1,0 +1,6 @@
+{
+  // Change this to your Worker's exact name in Cloudflare
+  "name": "YOUR-WORKER-NAME",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01"
+}
