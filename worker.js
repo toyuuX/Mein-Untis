@@ -1,4 +1,4 @@
-// Cloudflare Worker. Set three secrets: DSB_USER, DSB_PASS, APP_KEY (your own password for this app)
+// Cloudflare Worker. Set three secrets: DSB_USER, DSB_PASS, APP_KEY (your own password for this app) 
 const API = "https://mobileapi.dsbcontrol.de";
 
 const app = {
